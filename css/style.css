@@ -211,9 +211,6 @@ section:nth-child(6) {
   background-color: black;
   color: white;
 }
-.skills-container .icon-js {
-  color: black;
-}
 
 .skill-card {
   display: -webkit-box;
