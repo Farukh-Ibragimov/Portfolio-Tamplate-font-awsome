@@ -7,6 +7,7 @@ $white: white;
   gap: $gap;
   flex-direction: $direction;
 }
+
 h1 {
   font-size: 48px;
   @media  (max-width: 475px) {
@@ -35,7 +36,7 @@ section:nth-child(6) {
   position: relative;
   display: flex;
   padding: 0 32px;
-  @media  (max-width: 1275px) {
+  @media  (max-width: 975px) {
     flex-direction: column-reverse;
   }
 }
@@ -44,7 +45,7 @@ section:nth-child(6) {
   max-width: 1280px;
   margin: 0 auto;
   padding: 0 32px;
-  @media  (max-width: 1290px) {
+  @media  (max-width: 975px) {
     margin: 0 40px;
   }
   @media (max-width: 728px) {
@@ -154,7 +155,7 @@ section:nth-child(6) {
     width: 186px;
     height: 180px;
   }
-  @media (max-width: 475px) {
+  @media (max-width: 375px) {
     width: 150px;
     height: 150px;
   }
@@ -202,53 +203,15 @@ section:nth-child(6) {
     gap: 24px;
     align-items: center;
     @include flex(24px,center,left,row);
-    .icon-google  {
-      padding: 6px;
-      font-size: 20px;
-      width: 32px;
-      height: 32px;
-      background-color: $white;
-      border-radius: 50%;
-      overflow: hidden;
-      @media (max-width: 365px) {
-        padding: 6px;
-        font-size: 20px;
-        border-radius: 50%;
-        overflow: hidden;
-      }
-    }
-    .icon-youtube  {
-      padding: 6px;
-      width: 32px;
-      height: 32px;
-      @media (max-width: 365px) {
-        padding: 0 8px;
-        font-size: 15px;
-        width: 32px;
-        height: 32px;
-      }
-    }
-    .icon-apple  {
-      color: $primary;
-      width: 32px;
-      height: 32px;
-      font-size: 20px;
-    @media (max-width: 365px) {
-      padding: 0 6px;
-      width: 32px;
-      height: 32px;
-      font-size: 20px;
-    }
-    }
   }
 
   .card-header {
     font-size: 30px;
     @media (max-width: 960px) {
-      font-size: 24px;
+      font-size: 30px;
     }
-    @media (max-width: 730px) {
-      font-size: 18px;
+    @media (max-width: 770px) {
+      font-size: 24px;
     }
   }
   .card-description {
@@ -261,6 +224,17 @@ section:nth-child(6) {
     display: inline;
     width: 32px;
     height: 32px;
+  }
+}
+.experience-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  img {
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover
   }
 }
 .about {
